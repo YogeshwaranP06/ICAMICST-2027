@@ -1,0 +1,6 @@
+{
+  "name": "ICAMICST 2027 - International Conference Portal",
+  "description": "Official portal for ICAMICST 2027: 1st International Conference on Advanced Mathematical Modelling, Intelligent Computing, and Sustainable Smart Technologies at SRM TRP Engineering College, Tiruchirappalli, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
