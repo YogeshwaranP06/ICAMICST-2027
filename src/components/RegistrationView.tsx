@@ -25,7 +25,7 @@ export const RegistrationView: React.FC<RegistrationViewProps> = ({ onOpenRegist
             Registration & Fee Structure
           </h1>
           <p className="text-sm text-stone-600 mt-2 max-w-3xl leading-relaxed">
-            At least one author of each accepted paper must register at the applicable author rate by <strong>February 15, 2027</strong> for the manuscript to be included in the official Taylor &amp; Francis Scopus-indexed conference proceedings.
+            At least one author of each accepted paper must register at the applicable author rate by <strong>March 31, 2027</strong> for the manuscript to be included in the official Taylor &amp; Francis Scopus-indexed conference proceedings.
           </p>
         </div>
 
@@ -81,9 +81,9 @@ export const RegistrationView: React.FC<RegistrationViewProps> = ({ onOpenRegist
             <thead>
               <tr className="bg-stone-900 text-white font-semibold border-b border-stone-800">
                 <th className="p-3.5 pl-4">Participant Category</th>
-                <th className="p-3.5 font-tabular">Early Bird (By Jan 25, 2027)</th>
-                <th className="p-3.5 font-tabular">Regular (By Feb 15, 2027)</th>
-                <th className="p-3.5 font-tabular">On-Spot (Feb 18, 2027)</th>
+                <th className="p-3.5 font-tabular">Early Bird (By Mar 15, 2027)</th>
+                <th className="p-3.5 font-tabular">Regular (By Mar 31, 2027)</th>
+                <th className="p-3.5 font-tabular">On-Spot (Apr 5, 2027)</th>
                 <th className="p-3.5 pr-4 text-right">Action</th>
               </tr>
             </thead>

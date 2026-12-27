@@ -91,7 +91,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="mt-5 sm:mt-6 flex items-center justify-center gap-2 sm:gap-2.5 text-base sm:text-xl lg:text-2xl font-bold text-white tracking-wide">
             <Calendar className="w-5 h-5 sm:w-6 sm:h-6 text-white shrink-0" />
             <span>
-              18<sup className="text-xs sm:text-sm font-normal">th</sup> &amp; 19<sup className="text-xs sm:text-sm font-normal">th</sup> FEBRUARY 2027
+              5<sup className="text-xs sm:text-sm font-normal">th</sup> &amp; 6<sup className="text-xs sm:text-sm font-normal">th</sup> APRIL 2027
             </span>
           </div>
 
@@ -123,7 +123,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           {/* Submission Deadline Pill / Badge */}
           <div className="mt-6 inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-white/95 bg-black/35 backdrop-blur-xs border border-white/20 px-4 py-1.5 rounded-full">
             <Clock className="w-3.5 h-3.5 text-amber-300" />
-            <span>Full Paper Submission Deadline: <strong>January 10, 2027</strong></span>
+            <span>Full Paper Submission Deadline: <strong>February 28, 2027</strong></span>
           </div>
         </div>
       </section>
@@ -257,24 +257,28 @@ export const HomeView: React.FC<HomeViewProps> = ({
             {IMPORTANT_DATES.slice(0, 4).map((item) => (
               <div
                 key={item.id}
-                className={`p-5 rounded-lg border bg-white relative transition-shadow hover:shadow-sm ${
+                className={`p-5 rounded-lg border bg-white flex flex-col justify-between transition-shadow hover:shadow-sm ${
                   item.status === 'urgent'
                     ? 'border-amber-400 ring-1 ring-amber-300'
                     : 'border-stone-200'
                 }`}
               >
-                {item.status === 'urgent' && (
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-900 bg-amber-100 px-2 py-0.5 rounded absolute top-3 right-3">
-                    Active Deadline
-                  </span>
-                )}
-                <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider mb-2">
-                  {item.event}
-                </p>
-                <p className="text-xl font-bold font-tabular text-stone-900 mb-1">
-                  {item.formattedDate}
-                </p>
-                <p className="text-xs text-stone-500">{item.note}</p>
+                <div>
+                  {item.status === 'urgent' && (
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-900 bg-amber-100 px-2 py-0.5 rounded mb-2">
+                      Active Deadline
+                    </span>
+                  )}
+                  <p className="text-xs font-semibold text-stone-400 uppercase tracking-wider text-left mb-2">
+                    {item.event}
+                  </p>
+                </div>
+                <div>
+                  <p className="text-xl font-bold font-tabular text-stone-900 mb-1">
+                    {item.formattedDate}
+                  </p>
+                  <p className="text-xs text-stone-500 text-left">{item.note}</p>
+                </div>
               </div>
             ))}
           </div>
@@ -283,7 +287,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="flex items-center gap-2">
               <Calendar className="w-4 h-4 text-amber-800" />
               <span className="font-semibold text-stone-900">Conference Dates:</span>
-              <span className="text-stone-700">February 18–19, 2027 (Hybrid Inauguration & Parallel Sessions)</span>
+              <span className="text-stone-700">April 5–6, 2027 (Hybrid Inauguration & Parallel Sessions)</span>
             </div>
             <CalendarButton />
           </div>
@@ -292,38 +296,26 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 5. Call for Papers & 5 Tracks Highlights */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden bg-gradient-to-r from-[#0d284e] via-[#103366] to-[#1e293b] border border-blue-800/60 rounded-2xl p-6 sm:p-8 mb-8 shadow-lg text-white">
-          {/* Subtle decorative radial glow */}
-          <div className="absolute top-0 right-0 -mt-10 -mr-10 w-52 h-52 bg-gradient-to-br from-blue-400/20 to-sky-300/10 rounded-full blur-2xl pointer-events-none" />
-          <div className="absolute bottom-0 left-1/4 -mb-10 w-60 h-28 bg-indigo-500/15 rounded-full blur-3xl pointer-events-none" />
-
-          <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div className="space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 border border-blue-400/40 text-blue-200 text-xs font-bold uppercase tracking-wider shadow-2xs backdrop-blur-xs">
-                <Sparkles className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
-                <span>Scope of Research · 50 Sub-Topics</span>
-              </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-serif-academic font-bold text-white tracking-tight leading-tight">
-                Call for Papers ·{' '}
-                <span className="bg-gradient-to-r from-amber-300 via-amber-200 to-yellow-100 bg-clip-text text-transparent">
-                  5 Technical Tracks
-                </span>
-              </h2>
-              <p className="text-xs sm:text-sm text-blue-100/90 font-normal max-w-2xl leading-relaxed">
-                Explore multidisciplinary domains spanning mathematical modelling, IoT &amp; semiconductor devices, sustainable smart technologies, digital twins, and robotics &amp; AI/ML.
-              </p>
-            </div>
-
-            <div className="flex items-center gap-3 shrink-0">
-              <button
-                onClick={() => onNavigate('tracks')}
-                className="px-5 py-2.5 text-xs sm:text-sm font-bold text-stone-950 bg-gradient-to-r from-amber-400 via-amber-300 to-yellow-400 hover:from-amber-300 hover:to-yellow-300 border border-amber-300/70 rounded-xl shadow-md hover:shadow-xl transition-all flex items-center gap-2 cursor-pointer group active:scale-[0.98]"
-              >
-                <span>Explore All 5 Tracks</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform text-stone-950" />
-              </button>
-            </div>
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-stone-200 pb-6 mb-8">
+          <div className="space-y-1.5">
+            <p className="text-xs font-bold text-amber-800 uppercase tracking-widest">
+              Scope of Research · 50 Sub-Topics
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-serif-academic font-bold text-stone-900 leading-tight">
+              Call for Papers · 5 Technical Tracks
+            </h2>
+            <p className="text-xs sm:text-sm text-stone-600 max-w-2xl leading-relaxed">
+              Explore multidisciplinary domains spanning mathematical modelling, IoT &amp; semiconductor devices, sustainable smart technologies, digital twins, and robotics &amp; AI/ML.
+            </p>
           </div>
+
+          <button
+            onClick={() => onNavigate('tracks')}
+            className="px-4 py-2 text-xs font-semibold text-white bg-amber-900 hover:bg-amber-950 rounded-md transition-colors flex items-center gap-2 shrink-0 self-start sm:self-auto cursor-pointer"
+          >
+            <span>Explore All 5 Tracks</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </button>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -494,7 +486,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Transparent, Tiered Registration for Global Participation
             </h2>
             <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
-              Early bird discounts are active until <strong>January 25, 2027</strong>. Special packages are available for UG/PG students, PhD &amp; post-doc scholars, faculty members, and international virtual presenters.
+              Early bird discounts are active until <strong>March 15, 2027</strong>. Special packages are available for UG/PG students, PhD &amp; post-doc scholars, faculty members, and international virtual presenters.
             </p>
             <div className="flex flex-wrap items-center gap-4 text-xs text-stone-600 pt-2">
               <span className="flex items-center gap-1.5">

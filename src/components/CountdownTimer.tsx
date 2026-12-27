@@ -10,13 +10,13 @@ interface TimeLeft {
 }
 
 interface CountdownTimerProps {
-  targetDateIso?: string; // default to 2027-02-18T09:00:00+05:30
+  targetDateIso?: string; // default to 2027-04-05T09:00:00+05:30
   variant?: 'hero' | 'card' | 'compact';
   className?: string;
 }
 
-// Conference starts on February 18, 2027 at 09:00 IST
-const DEFAULT_CONFERENCE_START = '2027-02-18T09:00:00+05:30';
+// Conference starts on April 5, 2027 at 09:00 IST
+const DEFAULT_CONFERENCE_START = '2027-04-05T09:00:00+05:30';
 
 function calculateTimeLeft(targetIso: string): TimeLeft {
   const target = new Date(targetIso).getTime();
@@ -83,7 +83,7 @@ export const CountdownTimer: React.FC<CountdownTimerProps> = ({
       {/* Header Label */}
       <div className="flex items-center justify-center gap-2 mb-2 text-white/80 text-[11px] sm:text-xs font-semibold uppercase tracking-widest">
         <Clock className="w-3.5 h-3.5 text-amber-300 animate-pulse" />
-        <span>Countdown to Inaugural Session · Feb 18, 2027 (09:00 IST)</span>
+        <span>Countdown to Inaugural Session · Apr 5, 2027 (09:00 IST)</span>
       </div>
 
       {/* Main Glassmorphic Countdown Blocks */}

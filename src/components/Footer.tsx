@@ -1,7 +1,6 @@
 import React from 'react';
 import { PageId } from './Navbar';
 import { CONFERENCE_INFO } from '../data/conferenceData';
-import conferenceLogo from '../assets/images/icamicst_emblem_logo_1790412988555.jpg';
 import { Mail, Phone, MapPin, ExternalLink, ShieldCheck, Award } from 'lucide-react';
 
 interface FooterProps {
@@ -22,23 +21,13 @@ export const Footer: React.FC<FooterProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-12">
           {/* Col 1 & 2: Conference Overview */}
           <div className="lg:col-span-2 space-y-4">
-            <div className="flex items-center gap-3.5">
-              <div className="w-14 h-14 rounded-full bg-white p-1.5 shadow-lg shrink-0 flex items-center justify-center">
-                <img
-                  src={conferenceLogo}
-                  alt="ICAMICST 2027 Logo"
-                  className="w-full h-full object-contain"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-              <div>
-                <span className="font-cinzel text-2xl font-bold tracking-tight text-white block">
-                  ICAMICST <span className="text-amber-400">2027</span>
-                </span>
-                <p className="text-xs text-stone-400 font-medium">
-                  {CONFERENCE_INFO.fullTitle}
-                </p>
-              </div>
+            <div>
+              <span className="font-cinzel text-2xl font-bold tracking-tight text-white block">
+                ICAMICST <span className="text-amber-400">2027</span>
+              </span>
+              <p className="text-xs text-stone-400 font-medium mt-1">
+                {CONFERENCE_INFO.fullTitle}
+              </p>
             </div>
             <p className="text-xs text-stone-400 leading-relaxed max-w-md">
               A premier international forum bringing together world-class researchers, engineers, academic scholars, and industrial innovators to exchange breakthroughs in sustainable functional materials, neural intelligent architectures, and next-generation green systems.

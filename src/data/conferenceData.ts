@@ -82,7 +82,7 @@ export const CONFERENCE_INFO = {
   acronym: 'ICAMICST 2027',
   fullTitle: '1st International Conference on Advanced Mathematical Modelling, Intelligent Computing, and Sustainable Smart Technologies',
   theme: 'Synergizing Mathematical Modelling, Intelligent Computing & Sustainable Technologies',
-  dates: 'February 18–19, 2027',
+  dates: 'April 5–6, 2027',
   mode: 'Hybrid (On-Campus & Live Virtual Stream)',
   venue: 'SRM TRP Engineering College Campus, NH-45, Irungalur, Tiruchirappalli, Tamil Nadu, India - 621105 (Specific Venue & Hall Details To Be Updated Soon)',
   hostInstitution: 'SRM TRP Engineering College',
@@ -171,40 +171,40 @@ export const IMPORTANT_DATES: ImportantDate[] = [
   {
     id: 'd1',
     event: 'Full Manuscript Submission Deadline',
-    date: '2027-01-10',
-    formattedDate: 'January 10, 2027',
+    date: '2027-02-28',
+    formattedDate: 'February 28, 2027',
     status: 'urgent',
     note: 'Strict deadline; submit via Microsoft CMT'
   },
   {
     id: 'd2',
     event: 'Notification of Acceptance',
-    date: '2027-01-25',
-    formattedDate: 'January 25, 2027',
+    date: '2027-03-15',
+    formattedDate: 'March 15, 2027',
     status: 'upcoming',
     note: 'Double-blind peer review results released'
   },
   {
     id: 'd3',
     event: 'Camera-Ready Paper Submission',
-    date: '2027-02-12',
-    formattedDate: 'February 12, 2027',
+    date: '2027-03-28',
+    formattedDate: 'March 28, 2027',
     status: 'upcoming',
     note: 'Final manuscript & copyright form'
   },
   {
     id: 'd4',
     event: 'Registration Closes',
-    date: '2027-02-15',
-    formattedDate: 'February 15, 2027',
+    date: '2027-03-31',
+    formattedDate: 'March 31, 2027',
     status: 'upcoming',
     note: 'Mandatory for paper inclusion in proceedings'
   },
   {
     id: 'd5',
     event: 'Conference Dates',
-    date: '2027-02-18',
-    formattedDate: 'February 18–19, 2027',
+    date: '2027-04-05',
+    formattedDate: 'April 5–6, 2027',
     status: 'upcoming',
     note: 'Hybrid sessions (Online & Offline)'
   }
@@ -1081,7 +1081,7 @@ export const MAP_LOCATIONS: VenueLocation[] = [
 export const TRAVEL_INFO = {
   city: 'Tiruchirappalli (Trichy), Tamil Nadu, India',
   description: 'Tiruchirappalli, affectionately known as Trichy, is one of the most culturally revered and technologically prominent cities in Southern India. Situated gracefully along the banks of the historic Kaveri River, Trichy combines rich antiquity with modern educational prowess, hosting renowned institutions like SRM TRP Engineering College, NIT Trichy, IIM Tiruchirappalli, and major industrial hubs.',
-  weatherNote: 'February in Tiruchirappalli enjoys pleasant tropical winter weather with daytime temperatures around 28°C–31°C and refreshing evening breezes (20°C–22°C). Light cotton attire is recommended.',
+  weatherNote: 'Early April in Tiruchirappalli is warm and sunny, with daytime temperatures typically around 34°C–37°C and warm evenings (24°C–26°C). Light, breathable cotton attire and sun protection are recommended.',
   modes: [
     {
       title: 'By Air (Tiruchirappalli International Airport - TRZ)',

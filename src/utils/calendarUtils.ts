@@ -17,8 +17,8 @@ export const ICAMICST_CALENDAR_EVENTS = [
     description:
       '2nd International Conference on Applied Mathematics, Intelligent Computing and Sustainable Technologies (ICAMICST 2027).\\n\\nOrganized by SRM TRP Engineering College, Tiruchirappalli, Tamil Nadu, India.\\nHybrid Mode (Online & In-Person Sessions).\\n\\nWebsite: https://srmtrpec.edu.in',
     location: 'SRM TRP Engineering College, NH-45 Highway, Irungalur, Tiruchirappalli 621105, Tamil Nadu, India',
-    start: '20270218T090000',
-    end: '20270219T180000',
+    start: '20270405T090000',
+    end: '20270406T180000',
     tzid: 'Asia/Kolkata',
   },
   {
@@ -27,8 +27,8 @@ export const ICAMICST_CALENDAR_EVENTS = [
     description:
       'Final deadline for submitting full research papers to ICAMICST 2027 via Microsoft CMT portal.\\nSubmit at: https://cmt3.research.microsoft.com',
     location: 'Online via Microsoft CMT',
-    start: '20270110',
-    end: '20270111',
+    start: '20270228',
+    end: '20270301',
     allDay: true,
   },
   {
@@ -36,8 +36,8 @@ export const ICAMICST_CALENDAR_EVENTS = [
     title: 'ICAMICST 2027: Notification of Acceptance',
     description: 'Double-blind peer-review decisions communicated to authors.',
     location: 'Online via Email / Microsoft CMT',
-    start: '20270125',
-    end: '20270126',
+    start: '20270315',
+    end: '20270316',
     allDay: true,
   },
   {
@@ -45,8 +45,8 @@ export const ICAMICST_CALENDAR_EVENTS = [
     title: 'ICAMICST 2027: Camera-Ready Submission Deadline',
     description: 'Deadline to submit final formatted camera-ready papers and IEEE/Springer copyright forms.',
     location: 'Online',
-    start: '20270212',
-    end: '20270213',
+    start: '20270328',
+    end: '20270329',
     allDay: true,
   },
   {
@@ -54,8 +54,8 @@ export const ICAMICST_CALENDAR_EVENTS = [
     title: 'ICAMICST 2027: Author Registration Deadline',
     description: 'Mandatory author registration closes for paper inclusion in proceedings.',
     location: 'Online Registration Portal',
-    start: '20270215',
-    end: '20270216',
+    start: '20270331',
+    end: '20270401',
     allDay: true,
   },
 ];
@@ -148,11 +148,11 @@ export function downloadIcsFile(filename: string = 'ICAMICST-2027-Conference.ics
 export function getGoogleCalendarUrl(): string {
   const baseUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE';
   const text = encodeURIComponent('ICAMICST 2027 - International Conference on Applied Mathematics, Intelligent Computing and Sustainable Technologies');
-  // 2027-02-18 09:00 IST is 2027-02-18 03:30 UTC
-  // 2027-02-19 18:00 IST is 2027-02-19 12:30 UTC
-  const dates = '20270218T033000Z/20270219T123000Z';
+  // 2027-04-05 09:00 IST is 2027-04-05 03:30 UTC
+  // 2027-04-06 18:00 IST is 2027-04-06 12:30 UTC
+  const dates = '20270405T033000Z/20270406T123000Z';
   const details = encodeURIComponent(
-    '2nd International Conference on Applied Mathematics, Intelligent Computing and Sustainable Technologies (ICAMICST 2027)\n\nOrganized by SRM TRP Engineering College, Tiruchirappalli, Tamil Nadu, India.\nHybrid Mode (Online & In-Person Sessions).\n\nKey Dates:\n- Full Manuscript Submission: January 10, 2027\n- Notification of Acceptance: January 25, 2027\n- Camera-Ready Paper: February 12, 2027\n- Registration Closes: February 15, 2027\n- Conference Dates: February 18–19, 2027\n\nOfficial Website: https://srmtrpec.edu.in'
+    '2nd International Conference on Applied Mathematics, Intelligent Computing and Sustainable Technologies (ICAMICST 2027)\n\nOrganized by SRM TRP Engineering College, Tiruchirappalli, Tamil Nadu, India.\nHybrid Mode (Online & In-Person Sessions).\n\nKey Dates:\n- Full Manuscript Submission: February 28, 2027\n- Notification of Acceptance: March 15, 2027\n- Camera-Ready Paper: March 28, 2027\n- Registration Closes: March 31, 2027\n- Conference Dates: April 5–6, 2027\n\nOfficial Website: https://srmtrpec.edu.in'
   );
   const location = encodeURIComponent('SRM TRP Engineering College, NH-45 Highway, Irungalur, Tiruchirappalli 621105, Tamil Nadu, India');
 
@@ -165,8 +165,8 @@ export function getGoogleCalendarUrl(): string {
 export function getOutlookCalendarUrl(): string {
   const baseUrl = 'https://outlook.live.com/calendar/0/action/compose?rru=addevent';
   const subject = encodeURIComponent('ICAMICST 2027 - International Conference (SRM TRP Engineering College)');
-  const startdt = '2027-02-18T09:00:00+05:30';
-  const enddt = '2027-02-19T18:00:00+05:30';
+  const startdt = '2027-04-05T09:00:00+05:30';
+  const enddt = '2027-04-06T18:00:00+05:30';
   const body = encodeURIComponent(
     '2nd International Conference on Applied Mathematics, Intelligent Computing and Sustainable Technologies (ICAMICST 2027) organized by SRM TRP Engineering College, Tiruchirappalli, Tamil Nadu, India. Hybrid Mode.'
   );

@@ -27,16 +27,14 @@ export const ProgramView: React.FC = () => {
       </div>
 
       {/* Main Notice Banner: To Be Updated */}
-      <div className="bg-gradient-to-br from-amber-500/10 via-amber-100/40 to-stone-50 border border-amber-300/80 rounded-2xl p-6 sm:p-10 shadow-sm relative overflow-hidden">
-        <div className="absolute top-0 right-0 -mt-10 -mr-10 w-48 h-48 bg-gradient-to-br from-amber-400/20 to-orange-400/10 rounded-full blur-2xl pointer-events-none" />
-
-        <div className="relative z-10 max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-600/15 border border-amber-600/30 text-amber-900 text-xs font-extrabold uppercase tracking-wider">
-            <AlertCircle className="w-3.5 h-3.5 text-amber-700" />
+      <div className="bg-stone-100 border border-stone-200 border-l-4 border-l-amber-800 rounded-lg p-6 sm:p-8">
+        <div className="max-w-3xl space-y-4">
+          <p className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-800 uppercase tracking-widest">
+            <AlertCircle className="w-3.5 h-3.5" />
             <span>Session Schedule Status</span>
-          </div>
+          </p>
 
-          <h2 className="text-2xl sm:text-3xl font-serif-academic font-bold text-stone-900">
+          <h2 className="text-xl sm:text-2xl font-serif-academic font-bold text-stone-900">
             Technical Session Schedule · To Be Updated
           </h2>
 
@@ -44,12 +42,12 @@ export const ProgramView: React.FC = () => {
             The detailed session schedule, including individual oral presentation slots, session chairs, track groupings, and keynote timings, is currently being finalized. The complete timetable will be uploaded and published here after paper reviews and author confirmations are completed.
           </p>
 
-          <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-medium text-stone-700">
-            <div className="flex items-center gap-1.5 bg-white/80 border border-amber-200 px-3 py-1.5 rounded-md">
+          <div className="pt-2 flex flex-wrap items-center gap-3 text-xs font-medium text-stone-700">
+            <div className="flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-1.5 rounded-md">
               <Calendar className="w-3.5 h-3.5 text-amber-800" />
-              <span>Conference Dates: <strong>February 18–19, 2027</strong></span>
+              <span>Conference Dates: <strong>April 5–6, 2027</strong></span>
             </div>
-            <div className="flex items-center gap-1.5 bg-white/80 border border-amber-200 px-3 py-1.5 rounded-md">
+            <div className="flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-1.5 rounded-md">
               <Video className="w-3.5 h-3.5 text-amber-800" />
               <span>Mode: <strong>Hybrid (In-Person & Online)</strong></span>
             </div>

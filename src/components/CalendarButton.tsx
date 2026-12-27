@@ -125,7 +125,7 @@ export const CalendarButton: React.FC<CalendarButtonProps> = ({
                 Add to Google Calendar
               </p>
               <p className="text-[11px] text-stone-500">
-                Open directly in Google Calendar (Feb 18–19, 2027)
+                Open directly in Google Calendar (Apr 5–6, 2027)
               </p>
             </div>
           </button>

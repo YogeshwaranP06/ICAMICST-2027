@@ -39,7 +39,7 @@ export const TravelView: React.FC = () => {
             <div className="p-3 bg-amber-50/70 border border-amber-200 rounded text-xs text-amber-950 flex items-start gap-2">
               <Sun className="w-4 h-4 text-amber-800 shrink-0 mt-0.5" />
               <div>
-                <strong>Climate & Attire in February:</strong> {TRAVEL_INFO.weatherNote}
+                <strong>Climate & Attire in April:</strong> {TRAVEL_INFO.weatherNote}
               </div>
             </div>
           </div>

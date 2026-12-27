@@ -1,12 +1,9 @@
 import React from 'react';
 import { CONFERENCE_INFO, ORGANIZING_DEPARTMENTS } from '../data/conferenceData';
-import { useCampusImage } from '../context/CampusImageContext';
+import srmTrpAerialAbout from '../assets/images/srm_trp_aerial_about.jpg';
 import { Target, Compass, Eye, Award, CheckCircle, Building, BookOpen, Layers, ShieldCheck, Globe2 } from 'lucide-react';
-import srmTrpMainBuilding from '../assets/images/srm_trp_main_building.jpg';
-import srmTrpAccreditations from '../assets/images/srm_trp_accreditations_collaborations.jpg';
 
 export const AboutView: React.FC = () => {
-  const { campusImage } = useCampusImage();
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16 space-y-16">
       {/* Page Header */}
@@ -145,50 +142,26 @@ export const AboutView: React.FC = () => {
           </p>
         </div>
 
-        {/* Dual Campus Photographs: Aerial Campus & Main Building Portico */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <div className="rounded-xl overflow-hidden border border-stone-200 shadow-xs relative group bg-stone-900">
-            <img
-              src={campusImage}
-              alt="SRM TRP Engineering College Main Campus Aerial View"
-              className="w-full h-56 sm:h-64 object-cover object-center group-hover:scale-102 transition-transform duration-500"
-              referrerPolicy="no-referrer"
-            />
-            <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-stone-950/90 via-stone-950/50 to-transparent p-4 text-white flex items-end justify-between">
-              <div>
-                <p className="text-sm font-bold text-white">
-                  SRM TRP Engineering College Campus
-                </p>
-                <p className="text-xs text-stone-300">
-                  Main Academic Blocks &amp; Green Campus Grounds
-                </p>
-              </div>
-              <span className="px-2.5 py-0.5 bg-amber-500 text-stone-950 text-[11px] font-bold uppercase rounded shadow-xs">
-                Aerial View
-              </span>
+        {/* Campus Photograph: Aerial Campus View */}
+        <div className="rounded-xl overflow-hidden border border-stone-200 shadow-xs relative group bg-stone-900">
+          <img
+            src={srmTrpAerialAbout}
+            alt="SRM TRP Engineering College Main Campus Aerial View"
+            className="w-full h-64 sm:h-80 object-cover object-center group-hover:scale-102 transition-transform duration-500"
+            referrerPolicy="no-referrer"
+          />
+          <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-stone-950/90 via-stone-950/50 to-transparent p-4 sm:p-6 text-white flex items-end justify-between">
+            <div>
+              <p className="text-sm sm:text-base font-bold text-white">
+                SRM TRP Engineering College Campus
+              </p>
+              <p className="text-xs text-stone-300">
+                Main Academic Blocks &amp; Green Campus Grounds
+              </p>
             </div>
-          </div>
-
-          <div className="rounded-xl overflow-hidden border border-stone-200 shadow-xs relative group bg-stone-900">
-            <img
-              src={srmTrpMainBuilding}
-              alt="SRM TRP Engineering College Main Entrance Building Portico"
-              className="w-full h-56 sm:h-64 object-cover object-center group-hover:scale-102 transition-transform duration-500"
-              referrerPolicy="no-referrer"
-            />
-            <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-stone-950/90 via-stone-950/50 to-transparent p-4 text-white flex items-end justify-between">
-              <div>
-                <p className="text-sm font-bold text-white">
-                  Main Administrative Portico &amp; Reception
-                </p>
-                <p className="text-xs text-stone-300">
-                  SRM TRP Engineering College Entrance
-                </p>
-              </div>
-              <span className="px-2.5 py-0.5 bg-blue-600 text-white text-[11px] font-bold uppercase rounded shadow-xs">
-                College Facade
-              </span>
-            </div>
+            <span className="px-2.5 py-0.5 bg-amber-500 text-stone-950 text-[11px] font-bold uppercase rounded shadow-xs">
+              Aerial View
+            </span>
           </div>
         </div>
 
@@ -250,12 +223,27 @@ export const AboutView: React.FC = () => {
             </span>
           </div>
 
-          <div className="rounded-xl overflow-hidden border border-stone-200 shadow-sm bg-white p-2">
-            <img
-              src={srmTrpAccreditations}
-              alt="SRM TRP Engineering College Centres of Research, Accreditations (NAAC A+, NBA, UGC 2(F)), and International Collaborations"
-              className="w-full h-auto rounded-lg object-contain"
-            />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+              <ShieldCheck className="w-5 h-5 text-emerald-700" />
+              <p className="text-sm font-bold text-stone-900">NAAC A+ Accredited</p>
+              <p className="text-xs text-stone-500">Recognized for academic rigor and quality assurance.</p>
+            </div>
+            <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+              <Award className="w-5 h-5 text-amber-700" />
+              <p className="text-sm font-bold text-stone-900">NBA &amp; UGC 2(F)</p>
+              <p className="text-xs text-stone-500">Outcome-based engineering programs and statutory recognition.</p>
+            </div>
+            <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+              <Layers className="w-5 h-5 text-blue-700" />
+              <p className="text-sm font-bold text-stone-900">Centres of Research</p>
+              <p className="text-xs text-stone-500">Dedicated labs for AI, intelligent computing, and sustainability.</p>
+            </div>
+            <div className="bg-white border border-stone-200 rounded-xl p-4 space-y-1.5">
+              <Globe2 className="w-5 h-5 text-stone-700" />
+              <p className="text-sm font-bold text-stone-900">Global Collaborations</p>
+              <p className="text-xs text-stone-500">Active academic MoUs and international research partnerships.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -319,25 +307,34 @@ export const AboutView: React.FC = () => {
 
       {/* 5. Institutional Vision & Mission */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="p-6 sm:p-8 bg-stone-900 text-white rounded-lg space-y-4">
-          <div className="flex items-center gap-2 text-amber-400">
+        <div className="p-6 sm:p-8 bg-white border border-stone-200 rounded-lg space-y-4">
+          <div className="flex items-center gap-2 text-amber-800 border-b border-stone-100 pb-3">
             <Eye className="w-5 h-5" />
-            <h3 className="text-base font-cinzel font-bold tracking-wider uppercase">Our Vision</h3>
+            <h3 className="text-sm font-bold tracking-wider uppercase">Our Vision</h3>
           </div>
-          <p className="text-sm text-stone-300 font-serif-academic leading-relaxed italic">
+          <p className="text-sm sm:text-[15px] text-stone-800 font-normal leading-7">
             "To emerge as a world-renowned center of excellence in engineering education and interdisciplinary scientific innovation, producing ethical technologists and research breakthroughs that advance sustainable human progress."
           </p>
         </div>
 
-        <div className="p-6 sm:p-8 bg-amber-900 text-white rounded-lg space-y-4">
-          <div className="flex items-center gap-2 text-amber-200">
+        <div className="p-6 sm:p-8 bg-white border border-stone-200 rounded-lg space-y-4">
+          <div className="flex items-center gap-2 text-amber-800 border-b border-stone-100 pb-3">
             <Target className="w-5 h-5" />
-            <h3 className="text-base font-cinzel font-bold tracking-wider uppercase">Our Mission</h3>
+            <h3 className="text-sm font-bold tracking-wider uppercase">Our Mission</h3>
           </div>
-          <ul className="text-xs sm:text-sm text-amber-100/90 space-y-2 leading-relaxed">
-            <li>• Provide transformative, research-centric education anchored in rigorous fundamentals.</li>
-            <li>• Foster collaborative scientific investigations addressing critical global challenges in clean energy and artificial intelligence.</li>
-            <li>• Forge robust academic and industrial linkages that accelerate laboratory discoveries into societal solutions.</li>
+          <ul className="text-sm sm:text-[15px] text-stone-800 space-y-3 leading-7">
+            <li className="flex items-start gap-2.5">
+              <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-amber-800 shrink-0" />
+              <span>Provide transformative, research-centric education anchored in rigorous fundamentals.</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-amber-800 shrink-0" />
+              <span>Foster collaborative scientific investigations addressing critical global challenges in clean energy and artificial intelligence.</span>
+            </li>
+            <li className="flex items-start gap-2.5">
+              <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-amber-800 shrink-0" />
+              <span>Forge robust academic and industrial linkages that accelerate laboratory discoveries into societal solutions.</span>
+            </li>
           </ul>
         </div>
       </section>
